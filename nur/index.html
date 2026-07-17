@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Nūr — prayer times, quietly · Softlight</title>
+<meta name="description" content="Nūr is a minimal, elegant prayer-times app for iPhone. The five daily prayers, qibla, and quiet notifications. No ads — not now, not ever.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400&family=Jost:wght@200;300;400&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --gold:#c9aa6e;--gold-bright:#e0c896;--ivory:#f3eee4;
+    --dim:rgba(243,238,228,.42);--faint:rgba(243,238,228,.22);
+    --hairline:rgba(201,170,110,.16);
+    --serif:'Cormorant Garamond','Didot',Georgia,serif;
+    --sans:'Jost',-apple-system,'Helvetica Neue',sans-serif;
+  }
+  *{margin:0;padding:0;box-sizing:border-box;-webkit-font-smoothing:antialiased}
+  body{background:linear-gradient(180deg,#0c0f1a 0%,#07080e 100%);min-height:100vh;
+    font-family:var(--sans);color:var(--ivory);display:flex;flex-direction:column;align-items:center;overflow-x:hidden}
+  #stars{position:fixed;inset:0;pointer-events:none;z-index:0}
+  .star{position:absolute;background:#fff;border-radius:50%;animation:tw 5s ease-in-out infinite}
+  @keyframes tw{0%,100%{opacity:.1}50%{opacity:.5}}
+  nav{position:relative;z-index:1;width:100%;max-width:640px;padding:34px 28px 0}
+  nav a{color:var(--faint);text-decoration:none;font-size:10.5px;letter-spacing:.3em;
+    text-transform:uppercase;transition:color .3s}
+  nav a:hover{color:var(--gold)}
+  main{position:relative;z-index:1;max-width:640px;padding:0 28px;text-align:center;
+    display:flex;flex-direction:column;align-items:center;flex:1}
+  .moon{margin-top:9vh}
+  h1{font-family:var(--serif);font-weight:300;font-size:clamp(44px,8vw,60px);
+    letter-spacing:.22em;text-indent:.22em;margin-top:32px}
+  .sub{color:var(--gold);font-size:12px;letter-spacing:.32em;text-transform:uppercase;
+    text-indent:.32em;margin-top:14px}
+  .lead{color:var(--dim);font-weight:300;font-size:15.5px;line-height:2.15;
+    margin-top:52px;max-width:470px;letter-spacing:.02em}
+  .features{margin-top:58px;text-align:left;max-width:440px;width:100%}
+  .feature{display:flex;gap:20px;padding:20px 4px;border-bottom:1px solid var(--hairline);align-items:baseline}
+  .feature:last-child{border-bottom:none}
+  .f-name{font-family:var(--serif);font-size:19px;font-weight:400;color:var(--gold-bright);
+    letter-spacing:.06em;white-space:nowrap}
+  .f-desc{color:var(--dim);font-size:13px;font-weight:300;line-height:1.8;letter-spacing:.02em}
+  .price-note{color:var(--faint);font-size:11.5px;letter-spacing:.2em;text-transform:uppercase;
+    text-indent:.2em;margin-top:56px;line-height:2.2}
+  .badge{margin-top:26px;display:inline-block;border:1px solid rgba(201,170,110,.35);border-radius:999px;
+    padding:14px 34px;color:var(--gold);text-decoration:none;font-size:11px;letter-spacing:.28em;
+    text-transform:uppercase;text-indent:.28em;transition:all .3s}
+  .badge:hover{background:var(--gold);color:#0a0a0f}
+  footer{position:relative;z-index:1;margin-top:auto;padding:80px 28px 44px;text-align:center}
+  footer a{color:var(--faint);text-decoration:none;font-size:11px;letter-spacing:.22em;
+    text-transform:uppercase;transition:color .3s;margin:0 14px}
+  footer a:hover{color:var(--gold)}
+  .copy{color:rgba(243,238,228,.14);font-size:10px;letter-spacing:.18em;margin-top:18px}
+</style>
+</head>
+<body>
+<div id="stars"></div>
+<nav><a href="/">← Softlight</a></nav>
+<main>
+  <svg class="moon" width="64" height="64" viewBox="0 0 44 44" aria-hidden="true">
+    <defs>
+      <radialGradient id="mg" cx="35%" cy="30%"><stop offset="0%" stop-color="#e8d9b8"/><stop offset="100%" stop-color="#c9aa6e"/></radialGradient>
+      <filter id="glow"><feGaussianBlur stdDeviation="2.4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+    </defs>
+    <path d="M 27 4 A 18.5 18.5 0 1 0 27 40 A 15 15 0 1 1 27 4 Z" fill="url(#mg)" filter="url(#glow)" opacity=".93"/>
+  </svg>
+
+  <h1>NŪR</h1>
+  <div class="sub">Prayer times, quietly</div>
+
+  <p class="lead">
+    One beautiful screen. The five daily prayers, a living moon,
+    a countdown to the next — and nothing else. No ads, no clutter,
+    no maze of menus. Just prayer and time.
+  </p>
+
+  <div class="features">
+    <div class="feature"><div class="f-name">Precise</div><div class="f-desc">Times calculated on your iPhone with standard astronomical methods — Muslim World League, ISNA, Umm al-Qura and more, chosen automatically for your region.</div></div>
+    <div class="feature"><div class="f-name">Quiet</div><div class="f-desc">One gentle notification per prayer. Silent by default, adhan only if you choose. Nothing else, ever.</div></div>
+    <div class="feature"><div class="f-name">Qibla</div><div class="f-desc">A hairline compass, one swipe away, pointing to the Kaaba.</div></div>
+    <div class="feature"><div class="f-name">Private</div><div class="f-desc">No servers, no accounts, no analytics. Your location never leaves your phone.</div></div>
+    <div class="feature"><div class="f-name">Anywhere</div><div class="f-desc">Automatic location or any city on earth, with home-screen and lock-screen widgets.</div></div>
+  </div>
+
+  <div class="price-note">Free for your first 30 days<br>then $0.99 a month · cancel anytime</div>
+
+  <!-- Replace href with your App Store link once live -->
+  <a class="badge" href="#">Coming to the App Store</a>
+</main>
+
+<footer>
+  <a href="/nur/privacy/">Privacy</a>
+  <a href="/nur/terms/">Terms</a>
+  <a href="mailto:aihighseas@gmail.com">Support</a>
+  <div class="copy">© 2026 Softlight</div>
+</footer>
+
+<script>
+  const sf=document.getElementById('stars');
+  for(let i=0;i<110;i++){
+    const s=document.createElement('div');s.className='star';
+    s.style.width=s.style.height=(Math.random()*1.7+.4)+'px';
+    s.style.left=Math.random()*100+'%';
+    s.style.top=Math.random()*100+'%';
+    s.style.animationDelay=(Math.random()*5)+'s';
+    s.style.animationDuration=(3.5+Math.random()*4)+'s';
+    sf.appendChild(s);
+  }
+</script>
+</body>
+</html>
